@@ -12,3 +12,21 @@
 - LeetCode 2293 – Min Max Game
 - Language: C++
 - Approach: Simulation
+
+### LeetCode 3379 – Transformed Array
+
+**Language:** C++
+
+**Approach:** Array Simulation and Circular Indexing
+
+**What I Learned:**
+
+1. Learned how to create and initialize vectors using `vector<int>`.
+2. Understood how to use the modulo (`%`) operator for circular array indexing.
+3. Learned how to handle negative numbers while calculating array indexes.
+4. Practiced accessing array elements using calculated indexes.
+5. Understood how to solve array problems using loops and a separate result vector.
+
+**Time Complexity:** O(n)
+
+**Space Complexity:** O(n)
