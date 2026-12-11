@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="eng">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>My Profile Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>My Profile</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#profile">Profile</a>
+            <a href="#edit-profile">Edit Profile</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="page">
+            <h2>Welcome to My Profile Website!</h2>
+
+            <p>
+                Welcome to my personal profile management website.
+                This platform allows users to view their personal
+                information and manage their profile details in one place.
+            </p>
+
+            <p>
+                You can explore the Profile section to view your
+                personal information, including name, email, and
+                professional details.
+            </p>
+
+            <p>
+                If you want to make changes, visit the Edit Profile
+                section to update your information.
+            </p>
+
+            <p>This website is built using HTML and CSS, focusing
+                on semantic HTML elements, clean design, user-friendly
+                navigation, and basic form validation.
+            </p>
+
+            <h3>Explore the website and manage your profile easily!</h3>
+
+        </section>
+
+        <section id="profile" class="page">
+            <h2>Profile Information</h2>
+
+            <img src="images/Photo.jpg" alt="Profile Picture">
+
+            <p><strong>Name:</strong> Karthik</p>
+            <p><strong>Email:</strong>karthik@example.com</p>
+            <p><strong>Role:</strong>Frontend Developer</p>
+        </section>
+
+        <section id="edit-profile" class="page">
+            <h2>Edit Profile</h2>
+
+            <form id="profileForm" novalidate>
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name">
+                <small id="nameError">Error</small>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+                <small id="emailError"></small>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+                <small id="phoneError"></small>
+
+                <button type="submit">Save Profile</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 My Profile Page</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

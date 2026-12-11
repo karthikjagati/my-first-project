@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    background-color: rgb(103, 14, 70);
+    color: white;
+}
+
+h1 {
+    padding: 10px 0 0;
+}
+
+nav {
+    margin-top: 20px;
+    background-color: rgb(132, 50, 102);
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(250, 246, 246);
+    margin: 0 12px;
+}
+
+main {
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+section {
+    background: rgb(216, 200, 200);
+    padding: 45px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 8px 8px 8px #363535;
+}
+
+/* Hide all sections initially */
+.page {
+    display: none;
+}
+
+/* Show selected section */
+.page:target {
+    display: block;
+}
+
+/* Show Home only when no section is selected */
+body:not(:has(.page:target)) #home {
+    display: block;
+}
+
+/* Hide Home when Profile or Edit Profile is selected */
+body:has(#profile:target) #home,
+body:has(#edit-profile:target) #home {
+    display: none;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: rgb(182, 22, 134);
+}
+
+img {
+    width: 12%;
+    border-radius: 10%;
+    margin-bottom: 15px;
+}
+
+#profile p {
+    margin: 10px 0;
+}
+
+label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+}
+
+input {
+    border: 1px solid #ccc;
+    /* border-radius: 6px; */
+    width: 100%;
+    padding: 8px;
+}
+
+input:focus {
+    outline: 2px solid #eb66af;
+}
+
+small {
+    color: rgb(244, 20, 169);
+    display: block;
+    margin-top: 3px;
+}
+
+button {
+    margin-top: 20px;
+    font-weight: bold;
+    border: 1px solid #ccc;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(251, 74, 133);
+    color: rgb(245, 247, 242);
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgb(212, 72, 119);
+}
+
+footer {
+    text-align: center;
+}
